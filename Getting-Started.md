@@ -46,4 +46,4 @@ Subserver can be used with any ruby app but takes special care to integrate with
 Plain ruby applications can follow the same setup as the Rails application. Simply put your Subscriber classes in the `./subscribers` directory and your config file in `./config/subserver.yml`. 
 
 
-Next: [[The Basics]]
+Next: [[Configuration]]
