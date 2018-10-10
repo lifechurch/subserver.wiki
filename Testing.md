@@ -3,7 +3,7 @@ Subserver provides a feature for you to test the use of Subserver without actual
 ```
 require 'sidekiq/testing'
 
-Sidekiq::Testing.fake!
+Subserver::Testing.fake!
 ```
 
 When in Testing mode calling `publish` on your topic will simply return `true`.
