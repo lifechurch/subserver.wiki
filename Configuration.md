@@ -25,7 +25,7 @@ end
 
 This allows you to independently scale your critical messages based on load. 
 
-### Subscriber Config
+## Subscriber Config
 When Subserver starts a listener thread for Pub/Sub it allows configuration of the underlying Pub/Sub subscriber. 
  
 ```
@@ -42,7 +42,7 @@ class MySubscriber
     inventory: 1000 
   }
 ```
-#### Avalible Subscriber Options:
+### Avalible Subscriber Options:
 | Option        | Type          | Description |
 | ------------- | ------------- | ----------- |
 | subscription  | string <br>  Required: True |  The name of the Pub/Sub topic subscription. |
