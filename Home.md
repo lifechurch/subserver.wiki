@@ -3,3 +3,4 @@ Subserver is a process that wraps the Google Pub/Sub gem as a fully formed proce
 Contents:
 * [[Getting Started]]
 * [[Configuration]]
+* [[Testing]]
