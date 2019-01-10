@@ -1,5 +1,4 @@
-# Configuration
-Subserver can be configured in a number of ways to best support your system. 
+Subserver can be configured in a number of ways to best support your system.
 
 ## Queues
 When starting the subserver process with `bundle exec subserver` subserver will start with the `default` queue. This means that any Subscriber that does not specify which queue it belongs to will be loaded by this instance of Subserver.  Breaking your subscribers into queues allows you to control the horizontal scaling by running multiple subserver processes. 
