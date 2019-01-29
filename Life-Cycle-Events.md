@@ -32,6 +32,6 @@ This event is fired when Subserver is told to gracefully shutdown its listeners 
 Hooks for the quiet event are ran in reverse order so that you can "backout" of the system. 
 
 ## Shutdown
-This event is fired just before the Subserver is terminated either due to a timeout after a quiet or due to receiving SIGKILL. 
+This event is fired just before the Subserver is terminated either due to a timeout after a quiet or due to receiving SIGTERM. 
 
-Hooks for the quiet event are ran in reverse order so that you can "backout" of the system. 
+Hooks for the shutdown event are ran in reverse order so that you can "backout" of the system. 
