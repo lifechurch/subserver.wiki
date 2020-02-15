@@ -1,7 +1,7 @@
 Subserver provides a feature for you to test the use of Subserver without actually publishing to PubSub.
 
 ```
-require 'sidekiq/testing'
+require 'subserver/testing'
 
 Subserver::Testing.fake!
 ```
