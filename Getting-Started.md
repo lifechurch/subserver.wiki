@@ -31,7 +31,7 @@ Subserver can be used with any ruby app but takes special care to integrate with
   credentails: 'path/to/credentails.json'
   ```
   
-  Note: Subserver respects Google's Credential Enviroment variables like PUBSUB_PROJECT and GOOGLE_CLOUD_KEYFILE. If no config is provided the default env varriables will be used. See Google's [authentication guide](https://googlecloudplatform.github.io/google-cloud-ruby/#/docs/google-cloud-pubsub/v0.31.0/guides/authentication) for more info. 
+  Note: Subserver respects Google's Credential Enviroment variables like PUBSUB_PROJECT and GOOGLE_APPLICATION_CREDENTIALS. If no config is provided the default env varriables will be used. See Google's [authentication guide](https://googlecloudplatform.github.io/google-cloud-ruby/#/docs/google-cloud-pubsub/v0.31.0/guides/authentication) for more info. 
 
 
 
